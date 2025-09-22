@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Styling Showcase</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ffecd2, #fcb69f);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background-color: #333;
+      color: white;
+      font-size: 28px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    /* Text Styles */
+    .text-styles p {
+      margin: 10px 0;
+    }
+    .bold { font-weight: bold; }
+    .italic { font-style: italic; }
+    .underline { text-decoration: underline; }
+    .shadow { text-shadow: 2px 2px 4px gray; }
+    .fancy {
+      font-family: 'Georgia', serif;
+      font-size: 20px;
+      color: #4b0082;
+    }
+
+    /* Box Styles */
+    .box {
+      margin: 15px 0;
+      padding: 15px;
+      border: 3px solid #333;
+      border-radius: 12px;
+      background-color: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Hover Effects */
+    .hover-box {
+      transition: transform 0.3s, background 0.3s;
+      cursor: pointer;
+    }
+    .hover-box:hover {
+      transform: scale(1.1);
+      background: lightblue;
+    }
+
+    /* Button Styles */
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+    .btn-primary {
+      background: #4CAF50;
+      color: white;
+    }
+    .btn-primary:hover {
+      background: #45a049;
+    }
+    .btn-danger {
+      background: #e74c3c;
+      color: white;
+    }
+    .btn-danger:hover {
+      background: #c0392b;
+    }
+  </style>
+</head>
+<body>
+  <header>Styling Techniques Showcase</header>
+  
+  <section class="text-styles">
+    <h2>Text Styling</h2>
+    <p class="bold">This is bold text</p>
+    <p class="italic">This is italic text</p>
+    <p class="underline">This is underlined text</p>
+    <p class="shadow">This text has a shadow</p>
+    <p class="fancy">This is fancy styled text</p>
+  </section>
+
+  <section>
+    <h2>Box Styling</h2>
+    <div class="box">This box has border, rounded corners, and shadow</div>
+    <div class="box hover-box">Hover over this box to see the effect</div>
+  </section>
+
+  <section>
+    <h2>Button Styling</h2>
+    <button class="btn btn-primary">Primary Button</button>
+    <button class="btn btn-danger">Danger Button</button>
+  </section>
+</body>
+</html>
